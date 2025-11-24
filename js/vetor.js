@@ -7,3 +7,8 @@ mensagem.textContent = produto [1];
 
 
 }
+
+function imprimir(){
+
+    
+}
